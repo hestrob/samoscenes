@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SAMOSCENES — Cinematic Films, Sacramento</title>
+<meta name="description" content="Samoscenes is a cinematic video production studio in Sacramento, CA. Documentary films, event coverage, and brand content — two productions a month, full attention on yours." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=Special+Elite&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ============ FILM LEADER PRELOADER ============ -->
+<div class="leader" id="leader" aria-hidden="true">
+  <div class="leader__cross leader__cross--v"></div>
+  <div class="leader__cross leader__cross--h"></div>
+  <div class="leader__ring"></div>
+  <div class="leader__sweep" id="leaderSweep"></div>
+  <div class="leader__num" id="leaderNum">3</div>
+  <div class="leader__label">SAMOSCENES &nbsp;·&nbsp; PICTURE START</div>
+</div>
+
+<!-- ============ FIXED CHROME ============ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="letterbox letterbox--top" aria-hidden="true"></div>
+<div class="letterbox letterbox--bottom" aria-hidden="true"></div>
+
+<header class="chrome chrome--top">
+  <a class="slate-logo" href="#top">
+    <span class="slate-logo__clap"></span>
+    SAMO<em>SCENES</em>
+  </a>
+  <div class="rec" aria-hidden="true">
+    <span class="rec__dot"></span>REC
+    <span class="timecode" id="timecode">00:00:00:00</span>
+  </div>
+</header>
+
+<nav class="chrome chrome--bottom" aria-label="Scenes">
+  <div class="reel-track">
+    <div class="reel-progress" id="reelProgress"></div>
+    <a href="#top"      class="marker" data-scene="hero"><span class="marker__tick"></span><span class="marker__label">OPEN</span></a>
+    <a href="#films"    class="marker" data-scene="films"><span class="marker__tick"></span><span class="marker__label">FILMS</span></a>
+    <a href="#director" class="marker" data-scene="director"><span class="marker__tick"></span><span class="marker__label">DIRECTOR</span></a>
+    <a href="#process"  class="marker" data-scene="process"><span class="marker__tick"></span><span class="marker__label">PROCESS</span></a>
+    <a href="#booking"  class="marker" data-scene="booking"><span class="marker__tick"></span><span class="marker__label">BOOK</span></a>
+  </div>
+</nav>
+
+<main id="top">
+
+  <!-- ============ SCENE 01 · HERO ============ -->
+  <section class="hero scene" data-scene="hero">
+    <p class="scene-slug reveal">SCENE 01 — EXT. SACRAMENTO — GOLDEN HOUR</p>
+    <h1 class="hero__title">
+      <span class="hero__line reveal">EVERY STORY</span>
+      <span class="hero__line reveal">DESERVES THE</span>
+      <span class="hero__line hero__line--accent reveal">BIG&nbsp;SCREEN<span class="cursor-bar"></span></span>
+    </h1>
+    <p class="hero__sub reveal">
+      Samoscenes is a one-director film studio in Natomas, Sacramento.
+      I make documentaries, event films, and brand stories — and I only take
+      <strong>two productions a month</strong>, so yours gets everything I have.
+    </p>
+    <div class="hero__cta reveal">
+      <a class="btn btn--gold" href="#booking">Start Your Production</a>
+      <a class="btn btn--ghost" href="#films">See What I Shoot</a>
+    </div>
+    <div class="hero__scroll reveal" aria-hidden="true">SCROLL TO ROLL FILM<span class="hero__scroll-line"></span></div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__inner" id="marqueeInner">
+      <span>DOCUMENTARY FILMS&ensp;✦&ensp;WEDDINGS&ensp;✦&ensp;BRAND STORIES&ensp;✦&ensp;GRADUATIONS&ensp;✦&ensp;FAMILY HISTORIES&ensp;✦&ensp;CELEBRATIONS&ensp;✦&ensp;</span>
+    </div>
+  </div>
+
+  <!-- ============ SCENE 02 · FILMS / SERVICES ============ -->
+  <section class="scene section" id="films" data-scene="films">
+    <p class="scene-slug reveal">SCENE 02 — INT. THE THEATER — NOW SHOWING</p>
+    <h2 class="section__title reveal">NOW <em>SHOWING</em></h2>
+    <p class="section__lede reveal">Three kinds of productions. Honest pricing on the poster, like it should be.</p>
+
+    <div class="posters">
+      <article class="poster reveal" tabindex="0">
+        <div class="poster__art poster__art--doc">
+          <span class="poster__genre">FEATURE</span>
+          <span class="poster__big">THE<br/>DOCU-<br/>MENTARY</span>
+        </div>
+        <div class="poster__body">
+          <h3>Documentary Films</h3>
+          <p>Personal stories, family histories, and brand narratives told with patience and craft. 5–20+ minute final cuts.</p>
+          <div class="poster__meta">
+            <span class="poster__price">$1,000 – $3,500+</span>
+            <span class="poster__runtime">RUNTIME 5–20 MIN</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="poster reveal" tabindex="0">
+        <div class="poster__art poster__art--event">
+          <span class="poster__genre">ONE NIGHT ONLY</span>
+          <span class="poster__big">THE<br/>BIG<br/>DAY</span>
+        </div>
+        <div class="poster__body">
+          <h3>Day Event Coverage</h3>
+          <p>Weddings, birthdays, graduations, celebrations. Full-day filming with a highlight reel you'll replay forever.</p>
+          <div class="poster__meta">
+            <span class="poster__price">$1,200 – $3,000</span>
+            <span class="poster__runtime">FULL DAY + HIGHLIGHT REEL</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="poster reveal" tabindex="0">
+        <div class="poster__art poster__art--brand">
+          <span class="poster__genre">ONGOING SERIES</span>
+          <span class="poster__big">THE<br/>BRAND<br/>SEASON</span>
+        </div>
+        <div class="poster__body">
+          <h3>Monthly Content</h3>
+          <p>A recurring season of content for your brand — quarterly shoot days, a steady stream of cinematic material.</p>
+          <div class="poster__meta">
+            <span class="poster__price">$1,000 – $1,800 / qtr</span>
+            <span class="poster__runtime">RENEWED QUARTERLY</span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="footnote reveal">Travel beyond the Sacramento area adds a location surcharge — quoted up front, never a surprise.</p>
+  </section>
+
+  <!-- ============ SCENE 03 · DIRECTOR ============ -->
+  <section class="scene section section--dark" id="director" data-scene="director">
+    <p class="scene-slug reveal">SCENE 03 — INT. EDIT BAY — NIGHT</p>
+    <div class="director">
+      <div class="director__frame reveal">
+        <div class="viewfinder">
+          <span class="viewfinder__corner viewfinder__corner--tl"></span>
+          <span class="viewfinder__corner viewfinder__corner--tr"></span>
+          <span class="viewfinder__corner viewfinder__corner--bl"></span>
+          <span class="viewfinder__corner viewfinder__corner--br"></span>
+          <div class="viewfinder__inner">
+            <span class="viewfinder__initials">KS</span>
+            <span class="viewfinder__caption">KANIJAH SAMOSINO<br/>DIRECTOR · EDITOR · FOUNDER</span>
+          </div>
+          <span class="viewfinder__hud viewfinder__hud--tl">4K · 24FPS</span>
+          <span class="viewfinder__hud viewfinder__hud--br">ISO 800 · ƒ1.8</span>
+        </div>
+      </div>
+      <div class="director__copy">
+        <h2 class="section__title reveal">THE <em>DIRECTOR</em></h2>
+        <p class="reveal">I'm Kanijah. Samoscenes started in December 2025 with one belief:
+        <strong>amazing people and amazing stories deserve to be seen.</strong></p>
+        <p class="reveal">I'm a man of faith and family first, and that shapes how I work —
+        with intention, on purpose, never rushed. I shoot weekends, edit nights,
+        and I cap my calendar at two productions a month. Not because I have to.
+        Because your story shouldn't share my attention with five others.</p>
+        <blockquote class="reveal">"I believe in creating visibility for amazing stories and amazing people."</blockquote>
+        <ul class="director__facts reveal">
+          <li><span>BASED</span>Natomas, Sacramento CA</li>
+          <li><span>EST.</span>December 2025</li>
+          <li><span>CAPACITY</span>2 productions / month</li>
+          <li><span>REPLIES</span>Within 24 hours, personally</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SCENE 04 · PROCESS / STORYBOARD ============ -->
+  <section class="scene section" id="process" data-scene="process">
+    <p class="scene-slug reveal">SCENE 04 — THE STORYBOARD</p>
+    <h2 class="section__title reveal">HOW YOUR FILM <em>GETS MADE</em></h2>
+    <div class="storyboard">
+      <article class="board reveal">
+        <div class="board__frame">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <circle cx="70" cy="55" r="16" class="sk"/>
+            <circle cx="130" cy="55" r="16" class="sk"/>
+            <path d="M55 90 Q100 110 145 90" class="sk"/>
+            <path d="M86 55 h28" class="sk sk--dash"/>
+          </svg>
+        </div>
+        <span class="board__num">PANEL 01</span>
+        <h3>The Conversation</h3>
+        <p>We talk — really talk. Who you are, what this story means, what it should feel like on screen.</p>
+      </article>
+      <article class="board reveal">
+        <div class="board__frame">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <rect x="30" y="25" width="60" height="38" class="sk"/>
+            <rect x="105" y="25" width="60" height="38" class="sk"/>
+            <rect x="30" y="72" width="60" height="24" class="sk"/>
+            <rect x="105" y="72" width="60" height="24" class="sk"/>
+            <path d="M40 35 l40 18 M115 60 l40 -25" class="sk sk--dash"/>
+          </svg>
+        </div>
+        <span class="board__num">PANEL 02</span>
+        <h3>The Plan</h3>
+        <p>Shot list, locations, schedule, and a clear quote. You'll know exactly what happens and what it costs.</p>
+      </article>
+      <article class="board reveal">
+        <div class="board__frame">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <rect x="55" y="35" width="70" height="45" rx="6" class="sk"/>
+            <path d="M125 50 l30 -12 v44 l-30 -12z" class="sk"/>
+            <circle cx="90" cy="57" r="13" class="sk"/>
+            <path d="M70 95 v12 M110 95 v12" class="sk"/>
+          </svg>
+        </div>
+        <span class="board__num">PANEL 03</span>
+        <h3>The Shoot</h3>
+        <p>Filming day. I keep it calm and human — the best moments happen when you forget the camera is there.</p>
+      </article>
+      <article class="board reveal">
+        <div class="board__frame">
+          <svg viewBox="0 0 200 120" aria-hidden="true">
+            <rect x="35" y="30" width="130" height="55" rx="4" class="sk"/>
+            <path d="M75 47 l35 10 -35 10z" class="sk"/>
+            <path d="M35 100 h130" class="sk"/>
+            <path d="M60 95 v10 M100 95 v10 M140 95 v10" class="sk sk--dash"/>
+          </svg>
+        </div>
+        <span class="board__num">PANEL 04</span>
+        <h3>The Premiere</h3>
+        <p>Edit, color, sound, delivery. You get a film built to be rewatched — and rights to share it everywhere.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SCENE 05 · BOOKING / CALL SHEET ============ -->
+  <section class="scene section section--dark" id="booking" data-scene="booking">
+    <p class="scene-slug reveal">SCENE 05 — FINAL SCENE — THE CALL SHEET</p>
+    <div class="booking">
+      <div class="booking__pitch">
+        <h2 class="section__title reveal">ROLL <em>CREDITS</em> ON WAITING</h2>
+        <div class="slots reveal" aria-label="Booking availability">
+          <span class="slots__label">THIS MONTH'S PRODUCTION SLOTS</span>
+          <div class="slots__row">
+            <span class="slot slot--open"><i></i>SLOT 1 — OPEN</span>
+            <span class="slot slot--open"><i></i>SLOT 2 — OPEN</span>
+          </div>
+          <span class="slots__note">Two a month. That's the whole model.</span>
+        </div>
+        <ul class="booking__contacts reveal">
+          <li><span>EMAIL</span><a href="mailto:samoscenes@gmail.com">samoscenes@gmail.com</a></li>
+          <li><span>INSTAGRAM</span><a href="https://instagram.com/samoscenes" target="_blank" rel="noopener">@samoscenes</a></li>
+          <li><span>LOCATION</span>Natomas, Sacramento CA</li>
+          <li><span>PAYMENT</span>PayPal · Venmo</li>
+        </ul>
+      </div>
+
+      <form class="callsheet reveal" id="callsheet" autocomplete="off">
+        <div class="callsheet__head">
+          <span>CALL SHEET</span>
+          <span>NO. <em id="sheetNo">0612</em></span>
+        </div>
+        <label>TALENT (YOUR NAME)
+          <input type="text" name="name" placeholder="Jane Doe" required />
+        </label>
+        <label>CONTACT
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>PRODUCTION TYPE
+          <select name="type" required>
+            <option value="" disabled selected>Choose your picture…</option>
+            <option>Documentary Film</option>
+            <option>Day Event Coverage</option>
+            <option>Monthly Brand Content</option>
+            <option>Something else entirely</option>
+          </select>
+        </label>
+        <label>LOGLINE (TELL ME THE STORY)
+          <textarea name="story" rows="4" placeholder="My parents are celebrating 40 years and nobody has ever recorded their story…"></textarea>
+        </label>
+        <button class="btn btn--gold btn--full" type="submit">SEND TO DIRECTOR — ACTION 🎬</button>
+        <p class="callsheet__promise">Personal reply within 24 hours. Always.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ CREDITS FOOTER ============ -->
+  <footer class="credits">
+    <div class="credits__roll">
+      <p class="credits__title">SAMOSCENES</p>
+      <p class="credits__line"><span>DIRECTED BY</span>KANIJAH SAMOSINO</p>
+      <p class="credits__line"><span>SHOT ON LOCATION IN</span>SACRAMENTO, CALIFORNIA</p>
+      <p class="credits__line"><span>POWERED BY</span>FAITH · FAMILY · INTENTION</p>
+      <p class="credits__fin">FIN.</p>
+      <p class="credits__legal">© 2026 Samoscenes. No story too small.</p>
+    </div>
+  </footer>
+
+</main>
+
+<script src="js/main.js"></script>
+</body>
+</html>
